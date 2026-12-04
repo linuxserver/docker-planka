@@ -305,7 +305,7 @@ iconv-lite                                 0.4.24            npm
 iconv-lite                                 0.7.2             npm                       
 icu-data-en                                78.1-r0           apk                       
 icu-libs                                   78.1-r0           apk                       
-idna                                       3.20              python  (+1 duplicate)    
+idna                                       3.21              python  (+1 duplicate)    
 ieee754                                    1.2.1             npm                       
 ignore-walk                                8.0.0             npm                       
 importlib-metadata                         8.7.1             python                    
@@ -363,7 +363,7 @@ libbz2                                     1.0.8-r6          apk
 libcrypto3                                 3.5.9-r1          apk                       
 libcurl                                    8.23.0-r0         apk                       
 libexpat                                   2.11.0-r0         apk                       
-libffi                                     3.8.1-r0          apk                       
+libffi                                     3.8.2-r0          apk                       
 libgcc                                     15.2.0-r5         apk                       
 libidn2                                    2.3.8-r0          apk                       
 libintl                                    1.0-r0            apk                       
@@ -607,7 +607,7 @@ serve-static                               2.2.1             npm
 set-function-length                        1.2.2             npm                       
 setprototypeof                             1.2.0             npm                       
 setuptools                                 84.2.1            python                    
-shadow                                     4.18.0-r1         apk                       
+shadow                                     4.20.4-r0         apk                       
 sharp                                      0.35.5            npm                       
 shebang-command                            2.0.0             npm                       
 shebang-regex                              3.0.0             npm                       
@@ -724,5 +724,5 @@ yaml                                       2.9.1             npm
 yargs                                      3.4.5             npm                       
 zipp                                       3.23.0            python                    
 zlib                                       1.4-r0            apk                       
-zstd-libs                                  1.5.7-r2          apk                       
+zstd-libs                                  1.6.0-r1          apk                       
 zxcvbn                                     4.4.2             npm                       
