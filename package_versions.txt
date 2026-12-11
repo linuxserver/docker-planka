@@ -96,7 +96,7 @@ alpine-release                             3.24.4-r0         apk
 anchor                                     1.4.2             npm                       
 ansi-styles                                3.2.1             npm     (+4 duplicates)   
 ansi-styles                                4.3.0             npm                       
-apk-tools                                  3.0.9-r0          apk                       
+apk-tools                                  3.0.11-r0         apk                       
 apprise                                    1.11.0            python  (+1 duplicate)    
 aproba                                     2.1.0             npm                       
 archy                                      1.0.0             npm                       
@@ -132,8 +132,8 @@ browser_field                              UNKNOWN           npm
 buffer                                     5.6.0             npm                       
 buffer-equal-constant-time                 1.0.1             npm                       
 buffer-writer                              2.0.0             npm                       
-busybox                                    1.37.0-r31        apk                       
-busybox-binsh                              1.37.0-r31        apk                       
+busybox                                    1.37.0-r32        apk                       
+busybox-binsh                              1.37.0-r32        apk                       
 bytes                                      3.1.2             npm                       
 c-ares                                     1.34.9-r0         apk                       
 ca-certificates                            20261020-r0       apk                       
@@ -305,7 +305,7 @@ iconv-lite                                 0.4.24            npm
 iconv-lite                                 0.7.2             npm                       
 icu-data-en                                78.1-r0           apk                       
 icu-libs                                   78.1-r0           apk                       
-idna                                       3.21              python  (+1 duplicate)    
+idna                                       3.22              python  (+1 duplicate)    
 ieee754                                    1.2.1             npm                       
 ignore-walk                                8.0.0             npm                       
 importlib-metadata                         8.7.1             python                    
@@ -356,14 +356,14 @@ klaw-sync                                  6.0.0             npm
 knex                                       2.4.2             npm                       
 knex                                       3.3.0             npm                       
 kuler                                      2.0.0             npm                       
-libapk                                     3.0.9-r0          apk                       
+libapk                                     3.0.11-r0         apk                       
 libattr                                    2.5.2-r2          apk                       
 libbsd                                     0.12.2-r0         apk                       
 libbz2                                     1.0.8-r6          apk                       
-libcrypto3                                 3.5.9-r1          apk                       
+libcrypto3                                 3.5.10-r0         apk                       
 libcurl                                    8.23.0-r0         apk                       
 libexpat                                   2.11.0-r0         apk                       
-libffi                                     3.8.2-r0          apk                       
+libffi                                     3.8.3-r0          apk                       
 libgcc                                     15.2.0-r5         apk                       
 libidn2                                    2.3.8-r0          apk                       
 libintl                                    1.0-r0            apk                       
@@ -383,7 +383,7 @@ libpanelw                                  6.6_p20260516-r0  apk
 libpq                                      18.7-r0           apk                       
 libproc2                                   4.0.6-r0          apk                       
 libpsl                                     0.21.5-r3         apk                       
-libssl3                                    3.5.9-r1          apk                       
+libssl3                                    3.5.10-r0         apk                       
 libstdc++                                  15.2.0-r5         apk                       
 libunistring                               1.4.2-r0          apk                       
 linux-pam                                  1.7.1-r2          apk                       
@@ -463,7 +463,7 @@ nghttp2-libs                               1.70.0-r0         apk
 node-addon-api                             8.9.2             npm                       
 node-gyp                                   12.2.0            npm                       
 node-gyp-build                             4.8.4             npm                       
-nodejs                                     24.22.3-r0        apk                       
+nodejs                                     24.24.0-r0        apk                       
 nodemailer                                 9.1.1             npm                       
 nopt                                       9.0.0             npm                       
 npm                                        11.12.1           npm                       
@@ -523,8 +523,8 @@ pgpass                                     1.0.5             npm
 picocolors                                 1.1.1             npm                       
 picomatch                                  2.3.2             npm                       
 picomatch                                  4.0.3             npm                       
-pip                                        26.2.2            python                    
 pip                                        26.3              python                    
+pip                                        26.3.1            python                    
 planka-server                              UNKNOWN           npm                       
 platformdirs                               4.4.0             python                    
 pluralize                                  1.2.1             npm                       
@@ -545,11 +545,11 @@ prompt                                     1.2.1             npm
 promzard                                   3.0.1             npm                       
 proxy-addr                                 1.1.5             npm                       
 proxy-addr                                 2.0.8             npm                       
-pyc                                        3.14.10-r2        apk                       
-python3                                    3.14.10-r2        apk                       
-python3-ndbm                               3.14.10-r3        apk                       
-python3-pyc                                3.14.10-r2        apk                       
-python3-pycache-pyc0                       3.14.10-r2        apk                       
+pyc                                        3.14.11-r0        apk                       
+python3                                    3.14.11-r0        apk                       
+python3-ndbm                               3.14.11-r0        apk                       
+python3-pyc                                3.14.11-r0        apk                       
+python3-pycache-pyc0                       3.14.11-r0        apk                       
 pyyaml                                     6.0.4             python  (+1 duplicate)    
 qrcode-terminal                            0.12.0            npm                       
 qs                                         6.16.1            npm                       
@@ -635,8 +635,8 @@ spdx-expression-parse                      4.0.0             npm
 spdx-license-ids                           3.0.23            npm                       
 split2                                     4.2.0             npm                       
 sprintf-js                                 1.1.3             npm                       
-sqlite-libs                                3.53.4-r0         apk                       
-ssl_client                                 1.37.0-r31        apk                       
+sqlite-libs                                3.54.1-r0         apk                       
+ssl_client                                 1.37.0-r32        apk                       
 ssri                                       13.0.1            npm                       
 stack-trace                                0.0.10            npm                       
 statuses                                   1.3.1             npm                       
@@ -717,7 +717,7 @@ wrappy                                     1.0.2             npm
 write-file-atomic                          7.0.1             npm                       
 ws                                         8.21.3            npm                       
 xtend                                      4.0.2             npm                       
-xz-libs                                    5.8.4-r0          apk                       
+xz-libs                                    5.8.5-r0          apk                       
 yallist                                    4.0.0             npm     (+2 duplicates)   
 yallist                                    5.0.0             npm                       
 yaml                                       2.9.1             npm                       
